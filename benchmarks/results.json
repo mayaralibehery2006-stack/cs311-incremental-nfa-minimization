@@ -1,0 +1,267 @@
+{
+  "counterexample": [
+    {
+      "n": 2,
+      "states": 13,
+      "states_after": 5,
+      "almeida_calls": 200,
+      "almeida_ms": 0.3238349999605816,
+      "new_calls": 144,
+      "new_ms": 0.4339220000133537
+    },
+    {
+      "n": 3,
+      "states": 19,
+      "states_after": 6,
+      "almeida_calls": 844,
+      "almeida_ms": 1.0123550000002979,
+      "new_calls": 330,
+      "new_ms": 1.205028000015318
+    },
+    {
+      "n": 4,
+      "states": 25,
+      "states_after": 7,
+      "almeida_calls": 2648,
+      "almeida_ms": 2.646163000008528,
+      "new_calls": 592,
+      "new_ms": 2.769856999975673
+    },
+    {
+      "n": 5,
+      "states": 31,
+      "states_after": 8,
+      "almeida_calls": 8217,
+      "almeida_ms": 7.688434999977289,
+      "new_calls": 930,
+      "new_ms": 5.562235000013516
+    },
+    {
+      "n": 6,
+      "states": 37,
+      "states_after": 9,
+      "almeida_calls": 22488,
+      "almeida_ms": 20.208427999989453,
+      "new_calls": 1344,
+      "new_ms": 10.218734999966728
+    },
+    {
+      "n": 8,
+      "states": 49,
+      "states_after": 11,
+      "almeida_calls": 157840,
+      "almeida_ms": 135.8342949999951,
+      "new_calls": 2400,
+      "new_ms": 27.504214999964915
+    },
+    {
+      "n": 10,
+      "states": 61,
+      "states_after": 13,
+      "almeida_calls": 991264,
+      "almeida_ms": 865.2956760000166,
+      "new_calls": 3760,
+      "new_ms": 61.410688999956164
+    },
+    {
+      "n": 12,
+      "states": 73,
+      "states_after": 15,
+      "almeida_calls": 5729832,
+      "almeida_ms": 4883.392610999977,
+      "new_calls": 5424,
+      "new_ms": 121.65088599999763
+    }
+  ],
+  "deterministic": [
+    {
+      "states": 8,
+      "pairs": 64,
+      "states_after": 8,
+      "equiv_calls": 25,
+      "milliseconds": 0.10626700003513179
+    },
+    {
+      "states": 12,
+      "pairs": 144,
+      "states_after": 10,
+      "equiv_calls": 84,
+      "milliseconds": 0.35784899995405794
+    },
+    {
+      "states": 16,
+      "pairs": 256,
+      "states_after": 16,
+      "equiv_calls": 140,
+      "milliseconds": 0.7125089999817646
+    },
+    {
+      "states": 20,
+      "pairs": 400,
+      "states_after": 19,
+      "equiv_calls": 170,
+      "milliseconds": 1.2189160000275479
+    },
+    {
+      "states": 24,
+      "pairs": 576,
+      "states_after": 24,
+      "equiv_calls": 264,
+      "milliseconds": 2.2040429999492517
+    },
+    {
+      "states": 32,
+      "pairs": 1024,
+      "states_after": 32,
+      "equiv_calls": 528,
+      "milliseconds": 7.228847999954269
+    },
+    {
+      "states": 48,
+      "pairs": 2304,
+      "states_after": 48,
+      "equiv_calls": 1267,
+      "milliseconds": 35.24517100004232
+    }
+  ],
+  "nondeterministic": [
+    {
+      "states": 4,
+      "degree": 2,
+      "states_after": 4,
+      "equiv_calls": 51,
+      "milliseconds": 0.08383099998354737
+    },
+    {
+      "states": 6,
+      "degree": 2,
+      "states_after": 6,
+      "equiv_calls": 74,
+      "milliseconds": 0.11990000001560475
+    },
+    {
+      "states": 8,
+      "degree": 2,
+      "states_after": 8,
+      "equiv_calls": 140,
+      "milliseconds": 0.20985399999062793
+    },
+    {
+      "states": 10,
+      "degree": 2,
+      "states_after": 10,
+      "equiv_calls": 254,
+      "milliseconds": 0.36234200001672434
+    },
+    {
+      "states": 12,
+      "degree": 2,
+      "states_after": 12,
+      "equiv_calls": 328,
+      "milliseconds": 0.4635509999957321
+    }
+  ],
+  "nondeterministic_copies": [
+    {
+      "base_states": 3,
+      "copies": 2,
+      "states": 6,
+      "states_after": 1,
+      "milliseconds": 0.38765800002238393
+    },
+    {
+      "base_states": 3,
+      "copies": 3,
+      "states": 9,
+      "states_after": 3,
+      "milliseconds": 0.5413690000182214
+    },
+    {
+      "base_states": 3,
+      "copies": 4,
+      "states": 12,
+      "states_after": 2,
+      "milliseconds": 1.0547450000331082
+    },
+    {
+      "base_states": 4,
+      "copies": 2,
+      "states": 8,
+      "states_after": 4,
+      "milliseconds": 0.442329999998492
+    },
+    {
+      "base_states": 4,
+      "copies": 3,
+      "states": 12,
+      "states_after": 3,
+      "milliseconds": 0.8962780000274506
+    },
+    {
+      "base_states": 4,
+      "copies": 4,
+      "states": 16,
+      "states_after": 3,
+      "milliseconds": 1.5700799999649462
+    },
+    {
+      "base_states": 5,
+      "copies": 2,
+      "states": 10,
+      "states_after": 5,
+      "milliseconds": 0.5112259999577873
+    },
+    {
+      "base_states": 5,
+      "copies": 3,
+      "states": 15,
+      "states_after": 5,
+      "milliseconds": 1.2257890000455518
+    },
+    {
+      "base_states": 5,
+      "copies": 4,
+      "states": 20,
+      "states_after": 5,
+      "milliseconds": 2.54067399998803
+    }
+  ],
+  "signature": [
+    {
+      "automaton": "T4 (Sect. 3.1)",
+      "states": 25,
+      "signature_classes": 4,
+      "calls_without": 592,
+      "calls_with": 293
+    },
+    {
+      "automaton": "T6 (Sect. 3.1)",
+      "states": 37,
+      "signature_classes": 4,
+      "calls_without": 1344,
+      "calls_with": 668
+    },
+    {
+      "automaton": "4 copies of a 4-state DFA",
+      "states": 16,
+      "signature_classes": 4,
+      "calls_without": 150,
+      "calls_with": 54
+    },
+    {
+      "automaton": "random DFA, 16 states",
+      "states": 16,
+      "signature_classes": 7,
+      "calls_without": 111,
+      "calls_with": 53
+    },
+    {
+      "automaton": "random DFA, 24 states",
+      "states": 24,
+      "signature_classes": 5,
+      "calls_without": 258,
+      "calls_with": 143
+    }
+  ],
+  "total_ms": 6824.951456000008
+}

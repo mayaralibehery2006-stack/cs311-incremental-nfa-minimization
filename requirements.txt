@@ -1,0 +1,10 @@
+This project needs no third-party packages.
+
+Everything uses the Python 3 standard library only (Python 3.8 or newer):
+
+  python3 -m unittest discover -s tests -t .
+  python3 -m minimization.cli examples
+
+There is nothing to install and no requirements.txt to fill in. This file is here
+because the brief asked for a requirements.txt if one is needed; the honest answer
+is that it is not.
